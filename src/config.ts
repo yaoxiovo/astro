@@ -117,6 +117,11 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Home,
 		LinkPreset.Archive,
 		{
+			name: "文档",
+			url: "/docs/",
+			external: false,
+		},
+		{
 			name: "教材",
 			url: "/textbook/",
 			external: false,

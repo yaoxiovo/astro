@@ -122,6 +122,23 @@ const novelsCollection = defineCollection({
 	}),
 });
 
+const docsCollection = defineCollection({
+	schema: z.object({
+		title: z.string(),
+		description: z.string().optional().default(""),
+		category: z.string().optional().default("站点指南"),
+		order: z.number().optional().default(0),
+		icon: z
+			.string()
+			.optional()
+			.default("material-symbols:description-outline-rounded"),
+		published: z.date(),
+		updated: z.date().optional(),
+		tags: z.array(z.string()).optional().default([]),
+		draft: z.boolean().optional().default(false),
+	}),
+});
+
 export const collections: {
 	posts: ReturnType<typeof defineCollection>;
 	assets: ReturnType<typeof defineCollection>;
@@ -129,6 +146,7 @@ export const collections: {
 	music: ReturnType<typeof defineCollection>;
 	textbooks: ReturnType<typeof defineCollection>;
 	novels: ReturnType<typeof defineCollection>;
+	docs: ReturnType<typeof defineCollection>;
 } = {
 	posts: postsCollection,
 	assets: assetsCollection,
@@ -136,4 +154,5 @@ export const collections: {
 	music: musicCollection,
 	textbooks: textbooksCollection,
 	novels: novelsCollection,
+	docs: docsCollection,
 };
