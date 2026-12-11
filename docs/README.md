@@ -21,7 +21,7 @@
 ## 部署与迁移
 
 - [完整博客部署到首尔源站](./full-blog-deployment.md)：GitHub Actions 远端构建、增量原子发布与证书续期说明。
-- [Worker 本地迁移进度](./worker-migration.md)：Worker 迁至本地 Node.js 22 运行时的隔离部署与待办记录。
+- 本地迁移草稿（如 `docs/worker-migration.md`）按需在本地维护，不作为 CI 强制链接目标。
 
 ## 多媒体功能
 
