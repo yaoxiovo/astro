@@ -172,8 +172,8 @@ describe("漫画板块核心逻辑与数据导入完整性测试 (Comic Core & M
 				resolveComicImageUrl(huyao.banner, huyao.imageBaseUrl),
 				"https://blog-s3-cf.yaoxi.wiki/comics/huyao-xiaohongniang/banner.webp",
 			);
-			assert.strictEqual(huyao.totalChapters, 840);
-			assert.strictEqual(huyao.totalPages, 11222);
+			assert.strictEqual(huyao.totalChapters, 845);
+			assert.strictEqual(huyao.totalPages, 11294);
 			assert.ok(!("coverFallback" in huyao));
 			assert.ok(!("bannerFallback" in huyao));
 			assert.deepEqual(
